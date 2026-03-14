@@ -16,5 +16,12 @@ test:
   database: <%= ENV.fetch("DB_TEST_NAME", "starter_kit_rails_test") %>
 
 production:
-  <<: *default
-  database: <%= ENV.fetch("DB_NAME", "starter_kit_rails_production") %>
+  primary: &primary_production
+    <<: *default
+    database: <%= ENV.fetch("DB_NAME", "starter_kit_rails_production") %>
+  cable:
+    <<: *primary_production
+  queue:
+    <<: *primary_production
+  cache:
+    <<: *primary_production

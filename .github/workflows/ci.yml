@@ -2,8 +2,9 @@ name: CI
 
 on:
   pull_request:
+    branches-ignore: [ master ]
   push:
-    branches: [ master ]
+    branches-ignore: [ master ]
 
 jobs:
   scan_ruby:
@@ -38,7 +39,7 @@ jobs:
           bundler-cache: true
 
       - name: Prepare RuboCop cache
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         env:
           DEPENDENCIES_HASH: ${{ hashFiles('.ruby-version', '**/.rubocop.yml', '**/.rubocop_todo.yml', 'Gemfile.lock') }}
         with:
