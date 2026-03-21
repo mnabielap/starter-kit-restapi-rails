@@ -59,7 +59,7 @@ gem "dotenv-rails", "~> 3.2", groups: [:development, :test]
 
 gem "blueprinter", "~> 1.2"
 
-gem "pagy", "~> 43.3"
+gem "pagy", "~> 43.4"
 
 gem "rack-cors", "~> 3.0"
 
