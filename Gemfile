@@ -57,7 +57,7 @@ gem "pundit", "~> 2.5"
 
 gem "dotenv-rails", "~> 3.2", groups: [:development, :test]
 
-gem "blueprinter", "~> 1.2"
+gem "blueprinter", "~> 1.3"
 
 gem "pagy", "~> 43.3"
 
